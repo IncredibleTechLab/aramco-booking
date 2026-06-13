@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aramco Futsal</title>
+
+<meta name="description"
+content="Aramco Futsal Booking Website">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo-area">
+<div class="logo-area">
+
+  <img
+  src="logo.jpg"
+  class="logo">
+
+  <div class="logo-text">
+    <h2>
+      Aramco Futsal 
+    </h2>
+
+    <p>
+      Mallawapitiya
+    </p>
+  </div>
+
+</div>
+
+</div>
+
+<div class="nav-links" id="navMenu">
+
+<a href="#home">Home</a>
+<a href="#booking">Booking</a>
+<a href="#pricing">Pricing</a>
+<a href="#gallery">Gallery</a>
+<a href="#facilities">Facilities</a>
+<a href="#map">Location</a>
+
+<button id="adminLoginBtn"
+class="admin-btn">
+Admin Login
+</button>
+
+</div>
+
+<button class="menu-btn"
+onclick="toggleMenu()">
+
+<i class="fas fa-bars"></i>
+
+</button>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero"
+id="home">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>
+Aramco Futsal Online Booking System
+</h1>
+
+<p>
+Book football, cricket, gatherings,
+and indoor events easily online.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#booking"
+class="main-btn">
+Book Now
+</a>
+
+<a href="tel:0759999477"
+class="secondary-btn">
+Call Now
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BOOKING SECTION -->
+
+<section class="booking-section"
+id="booking">
+
+<div class="section-title">
+
+<h2>Live Booking</h2>
+
+<p>
+Choose your booking date and time
+</p>
+
+</div>
+
+<div class="booking-container">
+
+<div class="booking-form">
+
+<h3>Book Your Time</h3>
+
+<input type="text"
+id="name"
+placeholder="Full Name">
+
+<input type="tel"
+id="phone"
+placeholder="Phone Number">
+
+<input type="date"
+id="bookingDate">
+
+<select id="bookingTime">
+<option>Select Time</option>
+</select>
+
+<select id="hours">
+<option value="1">1 Hour</option>
+<option value="1.5">1.5 Hours</option>
+<option value="2">2 Hours</option>
+<option value="2.5">2.5 Hours</option>
+<option value="3">3 Hours</option>
+</select>
+
+<select id="purpose">
+<option>Football</option>
+<option>Cricket</option>
+<option>Gathering</option>
+<option>Practice</option>
+<option>Other</option>
+</select>
+
+<textarea id="notes"
+placeholder="Notes"></textarea>
+
+<div class="price-box">
+
+<h3>Total Price</h3>
+
+<h1 id="price">
+LKR 0
+</h1>
+
+</div>
+
+<button id="bookBtn"
+class="book-btn">
+
+Book Now
+
+</button>
+
+</div>
+
+<div class="slot-view">
+
+<h3>
+Today's Booking Slots
+</h3>
+
+<div id="slotContainer">
+
+<!-- LIVE SLOT DATA -->
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PRICING -->
+
+<section class="pricing"
+id="pricing">
+
+<div class="section-title">
+
+<h2>Pricing</h2>
+
+</div>
+
+<div class="pricing-box">
+
+<div class="price-card">
+
+<h3>Day Time</h3>
+
+<h1>LKR 1000</h1>
+
+<p>
+6:00 AM - 6:00 PM
+</p>
+
+</div>
+
+<div class="price-card">
+
+<h3>Night Time</h3>
+
+<h1>LKR 1500</h1>
+
+<p>
+After 6:00 PM
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FACILITIES -->
+
+<section class="facilities"
+id="facilities">
+
+<div class="section-title">
+
+<h2>Facilities</h2>
+
+</div>
+
+<div class="facility-grid">
+
+<div class="facility-card">
+
+<img src="viewing.jpg">
+
+<h3>Viewing Point</h3>
+
+<p>
+Top viewing area for visitors
+</p>
+
+</div>
+
+<div class="facility-card">
+
+<img src="prayer.jpg">
+
+<h3>Prayer Place</h3>
+
+<p>
+Muslim prayer place available
+</p>
+
+</div>
+
+<div class="facility-card">
+
+<img src="gathering.jpg">
+
+<h3>Gathering Area</h3>
+
+<p>
+Space for team gathering
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery"
+id="gallery">
+
+<div class="section-title">
+
+<h2>Gallery</h2>
+
+</div>
+
+<div class="gallery-grid">
+
+<img src="ground1.jpg">
+<img src="ground2.jpg">
+<img src="ground3.jpg">
+<img src="ground4.jpg">
+
+</div>
+
+</section>
+
+<!-- GOOGLE MAP -->
+
+<section class="map-section"
+id="map">
+
+<div class="section-title">
+
+<h2>Location</h2>
+
+</div>
+
+<iframe
+src="https://www.google.com/maps?q=7.477128,80.3837218&z=16&output=embed"
+allowfullscreen=""
+loading="lazy">
+
+</iframe>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+<h2>
+Need Help?
+</h2>
+
+<p>
+Contact us anytime
+</p>
+
+<div class="contact-buttons">
+
+<a href="tel:0759999477"
+class="call-btn">
+
+Call Now
+
+</a>
+
+<a href="https://wa.me/94759999477"
+target="_blank"
+class="whatsapp-btn">
+
+WhatsApp
+
+</a>
+
+</div>
+
+</section>
+
+<!-- CHATBOT BUTTON -->
+
+<div class="chatbot-button"
+id="chatbotButton">
+
+<img src="chatbot-logo.png">
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>
+Aramco Futsal Mallawapitiya
+</h3>
+
+<p>
+Powered By Incredible Tech Lab
+<br>Mohammed Amhar 0758970187</br>
+</p>
+
+</footer>
+
+<!-- SCRIPTS -->
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<script src="firebase-config.js"></script>
+<script src="firebase.js"></script>
+<script src="auth.js"></script>
+<script src="notifications.js"></script>
+<script src="chatbot.js"></script>
+<script src="admin.js"></script>
+<script src="script.js"></script>
+<div id="aiPopMessage" class="ai-pop-message">
+  Hi 👋 I am your AI assistant. Need help with booking?
+</div>
+</body>
+</html>
